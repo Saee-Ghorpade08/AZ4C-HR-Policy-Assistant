@@ -1,0 +1,299 @@
+[
+  {
+    "question": "How many casual leaves do I get in a year?",
+    "section": "4.1",
+    "answer": "7 days of casual leave a year.",
+    "must_include": [
+      "7"
+    ]
+  },
+  {
+    "question": "How many days a week can I work from home?",
+    "section": "5.1",
+    "answer": "Up to 2 days a week, but not on Thursday.",
+    "must_include": [
+      "2"
+    ]
+  },
+  {
+    "question": "What is the hotel limit per night for grade G2 in India?",
+    "section": "6.2",
+    "answer": "₹3,500 per night.",
+    "must_include": [
+      "3500"
+    ]
+  },
+  {
+    "question": "What is the notice period for a manager?",
+    "section": "8.1",
+    "answer": "90 days.",
+    "must_include": [
+      "90"
+    ]
+  },
+  {
+    "question": "How much memory do software engineers get in their laptop?",
+    "section": "9.1",
+    "answer": "16 GB.",
+    "must_include": [
+      "16"
+    ]
+  },
+  {
+    "question": "What is the sum insured for my parents?",
+    "section": "11.2",
+    "answer": "₹2,00,000 per year, and you pay the premium.",
+    "must_include": [
+      "200000"
+    ]
+  },
+  {
+    "question": "How long is probation?",
+    "section": "13.1",
+    "answer": "6 months.",
+    "must_include": [
+      "6"
+    ]
+  },
+  {
+    "question": "Is there a free bus from the railway station to the office?",
+    "section": null,
+    "answer": "The handbook does not cover this. Please ask HR.",
+    "must_include": [
+      "ask hr"
+    ]
+  },
+  {
+    "question": "How can I contact HR and how long do they take to respond?",
+    "section": "1.4",
+    "answer": "Contact HR through the HR portal or email. HR aims to answer tickets within 3 working days.",
+    "must_include": [
+      "3 working days"
+    ]
+  },
+  {
+    "question": "What are the standard working hours and core office hours?",
+    "section": "2.1",
+    "answer": "The standard working week is 40 hours, with core hours from 10:00 to 16:00.",
+    "must_include": [
+      "40",
+      "10:00",
+      "16:00"
+    ]
+  },
+  {
+    "question": "How many days do I have to correct my attendance on the HR portal?",
+    "section": "2.2",
+    "answer": "You can correct attendance yourself within 7 days.",
+    "must_include": [
+      "7 days"
+    ]
+  },
+  {
+    "question": "What dates define the leave year?",
+    "section": "3.1",
+    "answer": "The leave year runs from 1 January to 31 December.",
+    "must_include": [
+      "1 january",
+      "31 december"
+    ]
+  },
+  {
+    "question": "How many earned leaves can I carry forward to the next year?",
+    "section": "4.2",
+    "answer": "You can carry forward up to 40 days of unused earned leave.",
+    "must_include": [
+      "40"
+    ]
+  },
+  {
+    "question": "How many sick leaves do employees get in a year?",
+    "section": "4.3",
+    "answer": "Every employee gets 8 days of sick leave.",
+    "must_include": [
+      "8"
+    ]
+  },
+  {
+    "question": "How much home internet allowance do employees receive per month?",
+    "section": "5.3",
+    "answer": "Employees working from home at least one day a week receive ₹500 per month.",
+    "must_include": [
+      "500"
+    ]
+  },
+  {
+    "question": "What is the daily allowance for international travel?",
+    "section": "6.3",
+    "answer": "The international travel allowance is 60 US dollars per day for all grades.",
+    "must_include": [
+      "60"
+    ]
+  },
+  {
+    "question": "Within how many days should I submit my expense claims?",
+    "section": "7.1",
+    "answer": "Expense claims must be submitted within 60 days of spending the money.",
+    "must_include": [
+      "60 days"
+    ]
+  },
+  {
+    "question": "How much mobile phone allowance do employees receive every month?",
+    "section": "7.4",
+    "answer": "Employees receive ₹800 per month as a mobile phone allowance.",
+    "must_include": [
+      "800"
+    ]
+  },
+  {
+    "question": "What are the early release and buyout options for notice?",
+    "section": "8.2",
+    "answer": "You may buy out the remaining notice period by paying your basic salary for the days not served.",
+    "must_include": [
+      "basic salary"
+    ]
+  },
+  {
+    "question": "What is the laptop replacement schedule?",
+    "section": "9.2",
+    "answer": "Laptops are replaced every 5 years.",
+    "must_include": [
+      "5 years"
+    ]
+  },
+  {
+    "question": "How many floating holidays can I choose in a year?",
+    "section": "10.2",
+    "answer": "Employees may choose 3 floating holidays in a year.",
+    "must_include": [
+      "3"
+    ]
+  },
+  {
+    "question": "What is the group health insurance sum insured for an employee's family?",
+    "section": "11.1",
+    "answer": "The sum insured is ₹5,00,000 per family per year.",
+    "must_include": [
+      "500000"
+    ]
+  },
+  {
+    "question": "Can I accept a gift worth more than ₹2,500 from a client?",
+    "section": "12.1",
+    "answer": "Gifts worth more than ₹2,500 must be declared to HR within seven days and are usually returned.",
+    "must_include": [
+      "2500",
+      "seven days"
+    ]
+  },
+  {
+    "question": "In which month does the annual performance review take place?",
+    "section": "13.2",
+    "answer": "Performance is reviewed once a year in April.",
+    "must_include": [
+      "april"
+    ]
+  },
+  {
+    "question": "How many fire drills are conducted in the office each year?",
+    "section": "14.1",
+    "answer": "Every office holds 4 fire drills a year.",
+    "must_include": [
+      "4"
+    ]
+  },
+  {
+    "question": "Where should I report a phishing email or suspected security incident?",
+    "section": "15.2",
+    "answer": "Report the incident to the IT desk at once.",
+    "must_include": [
+      "it desk"
+    ]
+  },
+  {
+    "question": "How long does HR take to respond to a grievance ticket?",
+    "section": "16.1",
+    "answer": "HR will respond to a grievance within ten working days.",
+    "must_include": [
+      "ten working days"
+    ]
+  },
+  {
+    "question": "When is salary paid every month?",
+    "section": "17.1",
+    "answer": "Salary is paid on the last working day of each month.",
+    "must_include": [
+      "last working day"
+    ]
+  },
+  {
+    "question": "How many learning hours must an employee complete in a year?",
+    "section": "18.1",
+    "answer": "Every employee should complete at least 32 learning hours in a calendar year.",
+    "must_include": [
+      "32"
+    ]
+  },
+  {
+    "question": "What are the office building opening hours on working days?",
+    "section": "19.3",
+    "answer": "Offices are open from 07:00 to 22:00 on working days.",
+    "must_include": [
+      "07:00",
+      "22:00"
+    ]
+  },
+  {
+    "question": "Do employees get leave on Wellbeing Fridays?",
+    "section": "20.3",
+    "answer": "No. Employees are still working and must remain reachable, although internal meetings end by 15:00 on the last Friday of each month.",
+    "must_include": [
+      "not leave",
+      "15:00"
+    ]
+  },
+  {
+    "question": "How much deputation allowance is paid for a client site posting longer than 30 days?",
+    "section": "21.1",
+    "answer": "Employees receive ₹10,000 per month as deputation allowance.",
+    "must_include": [
+      "10000"
+    ]
+  },
+  {
+    "question": "Which documents must I upload before my first day?",
+    "section": "22.1",
+    "answer": "Upload proof of identity, proof of address, degree certificates and, if applicable, the relieving letter.",
+    "must_include": [
+      "identity",
+      "address",
+      "degree"
+    ]
+  },
+  {
+    "question": "Who can approve an exception to a company policy?",
+    "section": "25.1",
+    "answer": "Only the head of HR can approve a policy exception, and only in writing.",
+    "must_include": [
+      "head of hr",
+      "writing"
+    ]
+  },
+  {
+    "question": "Is there a bicycle purchase subsidy for employees?",
+    "section": null,
+    "answer": "The handbook does not cover this. Please ask HR.",
+    "must_include": [
+      "ask hr"
+    ]
+  },
+  {
+    "question": "Does the handbook cover childcare tuition reimbursement?",
+    "section": null,
+    "answer": "The handbook does not cover this. Please ask HR.",
+    "must_include": [
+      "ask hr"
+    ]
+  }
+]
